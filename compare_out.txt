@@ -1,0 +1,371 @@
+Baseline: flowerpot weekdays 2026-10-26 -> 2026-11-16 (67063 rows). Discone: 2026-11-18T16:30 -> 2026-11-19T16:40
+Assumes the same rtl_power gain settings on both antennas.
+
+=== 1. Band summary ===
+band      fpScans dcScans fpPk/scan dcPk/scan  fpFloor  dcFloor  dFloor
+airband       670      49      13.3      21.7    -46.0    -46.0     0.0
+gmrs462       669      49       0.4       1.7    -31.8    -30.8     1.0
+gmrs467       668      49       0.0       0.0    -32.0    -31.3     0.7
+lmr_450       669      49      32.1      45.2    -33.5    -29.5     4.0
+lmr_463       669      49       7.0      13.4    -29.0    -28.3     0.7
+twometer      669      49       4.9       5.8    -45.4    -44.6     0.8
+uhf_ham       669      49       8.9      17.6    -40.0    -39.8     0.2
+vhf_hi        669      49      25.6      32.6    -46.6    -45.9     0.7
+
+=== 2. Biggest changes in seen% (listed if seen >= 5% on either antenna) ===
+
+-- airband --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             120.28     4    27       7      10   -34.1   -32.1    2.0  UP
+             132.93    19    41       9      12   -33.7   -31.7    2.0  UP
+             122.75    12    33      20      26   -24.6   -17.6    7.0  UP
+             130.03    15    35      21      18   -31.4   -25.7    5.7  
+             125.43    25    45      11      13   -30.4   -28.6    1.8  
+             119.33     7    27       8       9   -33.5   -32.6    0.9  
+             132.83    57    76      17      17   -25.5   -20.1    5.4  
+             131.72    29    47      16      16   -30.2   -28.0    2.2  
+             120.08     1    18       7      12   -35.2   -32.2    3.0  NEW
+             134.78    11    27       7       7   -34.2   -34.3   -0.1  
+             132.70    26    41      11      13   -31.8   -29.6    2.2  
+             125.38     3    18       8       8   -33.0   -32.0    1.0  
+             120.58    36    51      12      16   -28.9   -27.9    1.0  
+             123.78     1    16       8       8   -33.8   -34.2   -0.5  NEW
+             122.70    14    29      13      17   -31.6   -27.9    3.7  
+             128.38     6    20       9       9   -31.0   -27.9    3.2  
+             119.88    35    49      13      17   -28.6   -22.3    6.2  
+             119.73     3    16       7      11   -33.7   -31.1    2.6  
+             118.80    17    31      14      17   -28.6   -16.2   12.4  
+             133.43     5    18       7       7   -33.6   -32.0    1.6  
+             125.95    56    69      23      32   -17.3   -10.9    6.4  
+             121.08    20    33       9       8   -32.7   -31.9    0.8  
+             125.04     4    16       8       8   -34.2   -33.0    1.2  
+             123.05     4    16      10      17   -33.8   -31.4    2.4  
+             135.10    11    22      10       9   -31.0   -30.6    0.4  
+
+-- gmrs462 --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             462.65     1    43       6       8   -20.8   -20.2    0.6  NEW
+             462.48    16    45      13       8   -20.8   -20.4    0.4  UP
+             462.46     0    20       6      12   -20.8   -20.4    0.4  NEW
+             462.72     2    18       8       8   -21.1   -20.3    0.8  
+             462.45     0    12       -       8       -   -20.2      -  NEW
+             462.56     0     6       -       8       -   -20.2      -  
+             462.74    11    10       9       6   -20.8   -20.4    0.4  
+
+-- gmrs467 --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+
+-- lmr_450 --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             453.67     0    84       6      85   -24.1   -18.1    6.0  NEW
+             454.61     9    92      17      94   -20.9    -9.1   11.8  UP
+             453.05     1    84       7      96   -24.5   -15.9    8.6  NEW
+             450.65     3    84      13      98   -23.9   -14.5    9.4  UP
+             459.24     3    80      12      54   -24.2   -15.4    8.8  UP
+             460.44   100    29     100      87    -6.5     2.2    8.7  DOWN
+             455.31     0    71       -      76       -   -19.1      -  NEW
+             458.04     0    71      20      39   -20.7   -17.4    3.3  NEW
+             452.51    14    80      18      91   -22.4   -17.4    5.0  UP
+             459.10    28    86      28      82   -22.9   -13.6    9.3  UP
+             453.52     4    59       7       7   -23.1   -17.6    5.5  UP
+             452.01     7    55      21      98   -23.4   -13.2   10.2  UP
+             461.85     7    53      13      40   -22.4   -12.4   10.0  UP
+             460.45     0    45       -      87       -     2.6      -  NEW
+             451.56    48     4      19       6   -21.5   -19.2    2.3  DOWN
+             452.42    48    86      22      28   -21.6   -13.1    8.5  UP
+             452.65    17    55      14      20   -21.2   -19.4    1.8  UP
+             454.51    39     2      66      61     2.3     3.0    0.7  DOWN
+             460.30   100    63     100      67    -4.7     2.3    7.0  DOWN
+             452.11    65    98      90      95   -17.3    -5.3   12.0  UP
+             453.31    67    98      89      95   -18.0    -6.0   12.0  UP
+             455.71    67    98      92      96   -11.2     0.9   12.1  UP
+             451.73    43    12      73      66     2.5     2.7    0.2  DOWN
+             450.13     0    31       -      10       -   -20.4      -  NEW
+             451.85   100    69     100      74   -10.8     2.0   12.9  DOWN
+
+-- lmr_463 --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             464.41     6    88      14      47   -17.7   -12.2    5.5  UP
+             463.63     2    55       6       9   -18.5   -17.0    1.5  UP
+             464.71    86    41      17      15    -2.1    -0.3    1.8  DOWN
+             464.58    35    80      14      26   -17.8   -15.7    2.1  UP
+             464.26    59   100      13      27   -17.2    -3.6   13.6  UP
+             463.81    48    84      20      31   -16.1   -12.2    3.9  UP
+             464.49     5    29      12      24    -0.2   -13.6  -13.4  UP
+             464.36     4    27       8      13   -17.5    -7.5   10.0  UP
+             463.54    30    49      23      63   -17.9    -5.2   12.7  
+             464.53     0    16      11      16   -16.3   -13.8    2.5  NEW
+             463.94     4    18      92     100   -13.1    -4.1    9.0  
+             464.72     0    14       -       7       -    -6.2      -  NEW
+             463.92    94    80      13      44    -5.3    -1.8    3.5  
+             464.70    13    27      16      16    -0.6    -0.2    0.4  
+             464.96     4    16      42      68   -10.6   -15.5   -4.9  
+             464.86    10    20      37      25   -14.7     0.3   15.0  
+             463.24    29    39      18      15    -8.7    -1.1    7.6  
+             463.49     5    14      20      21   -15.2   -12.0    3.2  
+             465.48     0     8       -      24       -    -0.6      -  
+             465.32     0     8       -      22       -    -2.0      -  
+             464.02     0     8       6      28   -16.9   -13.0    3.9  
+             464.33     6    12      13      17   -17.9   -11.2    6.7  
+             464.03     4    10       9       9   -17.5    -8.5    9.0  
+             465.59     0     6       -      24       -    -2.6      -  
+             465.56     0     6       -      19       -     0.4      -  
+
+-- twometer --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             147.77    25    94      10       9   -34.6   -32.3    2.3  UP
+             146.57    47   100      11       9   -34.3   -31.8    2.5  UP
+             145.01    77   100      13      22   -32.5   -30.1    2.4  UP
+             145.35    10     0      26       -   -27.1       -      -  
+             145.21    16     8      58      70   -23.3   -20.2    3.1  
+             145.11    27    20      42      41   -12.4   -15.0   -2.6  
+             146.52     6     0      61       -   -20.8       -      -  
+             144.36     6     8      30      10   -32.9   -30.6    2.3  
+             147.96     7     8      36      10   -23.6   -20.8    2.8  
+             146.76     7     8      36      10    -4.2    -1.5    2.8  
+             144.17   100   100      16      14   -26.7   -22.6    4.1  
+             145.37   100   100      18      14   -10.6    -6.4    4.2  
+             145.56     6     6      25      11   -33.8   -30.7    3.1  
+
+-- uhf_ham --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             431.10     0    86      39       9   -13.6    -2.6   11.0  NEW
+             433.63     0    82       6       8   -29.3   -23.6    5.7  NEW
+             433.26    38    88       8       8   -28.0   -23.5    4.5  UP
+             434.63    50    98       8       8   -27.1   -22.1    5.0  UP
+             434.12     1    33       6       6   -28.9   -27.2    1.7  NEW
+             434.07     6    37       6       7   -28.9   -26.1    2.8  UP
+             433.82     5    35       6       8   -29.0   -24.7    4.3  UP
+             434.11     2    31      13       8   -29.1   -27.1    2.0  UP
+             433.99    20    47       8      11   -26.1   -19.6    6.4  UP
+             434.09     4    31       6       7   -29.1   -26.1    3.0  UP
+             431.13     0    27      44       6   -16.4   -27.9  -11.4  NEW
+             433.73     1    27      11       6   -29.2   -28.4    0.8  NEW
+             434.05     8    33       7       8   -28.4   -24.9    3.5  UP
+             434.03    13    37       7       8   -28.0   -23.0    5.0  UP
+             434.25     0    22       -       8       -   -26.9      -  NEW
+             433.78     2    24       8       8   -29.4   -26.4    3.0  UP
+             431.07     0    22      33       6   -22.6   -28.3   -5.7  NEW
+             433.77     1    22       6       6   -29.2   -27.3    1.9  NEW
+             434.10     2    22       6       7   -29.6   -27.6    2.0  UP
+             434.16     1    20      17       6   -29.1   -28.3    0.8  NEW
+             434.08     5    22       8       7   -29.0   -25.7    3.3  
+             433.76     2    18      13       8   -29.2   -26.9    2.3  NEW
+             433.70     0    16       -       7       -   -28.0      -  NEW
+             434.13     0    16       6       6   -29.7   -27.3    2.4  NEW
+             433.74     0    16       6       7   -29.0   -27.8    1.2  NEW
+
+-- vhf_hi --       MHz   fp%   dc%  fpDuty  dcDuty    fpPk    dcPk    dPk  flag
+             162.99     0   100       -      84       -   -34.5      -  NEW
+             162.11     0    76       -      71       -   -35.0      -  NEW
+             163.86     0    71       -      69       -   -35.1      -  NEW
+             161.61    43   100      40     100   -36.1   -32.1    4.0  UP
+             158.82    61   100      11      18   -35.9   -32.6    3.3  UP
+             168.00    65    92      98      92   -32.6   -30.6    2.0  UP
+             152.27    15    41       7       7   -36.1   -35.3    0.8  UP
+             162.50    22    47     100     100   -28.4   -23.0    5.4  UP
+             152.12    95    73      43      39   -19.0   -14.8    4.2  DOWN
+             162.68     0    20       -      83       -   -34.3      -  NEW
+             151.13    14    33       7       8   -31.0   -27.2    3.8  
+             151.25    91    73      35      42   -26.7   -22.8    3.9  
+             153.27    16    33      19      24   -35.4   -32.1    3.3  
+             162.40     1    16      45      71   -36.1   -34.7    1.4  NEW
+             151.50    22     8      17      28    -6.7    -2.8    3.9  
+             159.34     0    14      28      21   -36.1   -34.0    2.1  NEW
+             151.16     2    14      12       9   -35.8   -34.9    0.9  NEW
+             154.27     6    18       8       6   -36.2   -35.6    0.6  
+             163.42    88   100      77     100   -35.7   -31.9    3.8  
+             153.83    89   100       8       8   -34.9   -33.3    1.6  
+             150.34     1    10       6      10   -36.5   -34.3    2.2  NEW
+             150.68     7    16      23      27   -36.3   -35.2    1.1  
+             153.92     1    10       6      11   -36.0   -33.7    2.3  NEW
+             153.73     0     8       -      12       -   -36.0      -  
+             153.41     0     8       -       6       -   -35.3      -  
+
+=== 3. Steady carriers (seen >= 90% on both): signal-level change at the same gain ===
+  lmr_450    450.53  fpPk   -14.2  dcPk    -7.5  dPk   +6.7
+  lmr_450    452.21  fpPk   -17.5  dcPk    -8.8  dPk   +8.7
+  lmr_450    452.47  fpPk   -12.6  dcPk    -0.6  dPk  +12.0
+  lmr_450    460.25  fpPk   -13.5  dcPk    -2.3  dPk  +11.2
+  lmr_450  median dPk +9.9 dB over 4 carriers; floor change 4.0 dB; net SNR change about +5.9 dB
+  lmr_463    464.21  fpPk    -1.3  dcPk    -1.3  dPk   +0.0
+  lmr_463  median dPk +0.0 dB over 1 carriers; floor change 0.7 dB; net SNR change about -0.7 dB
+  twometer   144.17  fpPk   -26.7  dcPk   -22.6  dPk   +4.1
+  twometer   145.37  fpPk   -10.6  dcPk    -6.4  dPk   +4.2
+  twometer median dPk +4.1 dB over 2 carriers; floor change 0.8 dB; net SNR change about +3.4 dB
+  uhf_ham    433.88  fpPk   -17.3  dcPk   -12.0  dPk   +5.3
+  uhf_ham  median dPk +5.3 dB over 1 carriers; floor change 0.2 dB; net SNR change about +5.1 dB
+  vhf_hi     151.56  fpPk   -16.5  dcPk   -12.7  dPk   +3.8
+  vhf_hi     151.65  fpPk   -16.6  dcPk   -12.7  dPk   +3.9
+  vhf_hi     151.74  fpPk   -15.1  dcPk   -10.9  dPk   +4.2
+  vhf_hi     152.04  fpPk   -18.0  dcPk   -14.1  dPk   +3.9
+  vhf_hi     152.30  fpPk   -32.9  dcPk   -29.8  dPk   +3.1
+  vhf_hi     152.35  fpPk   -34.5  dcPk   -33.8  dPk   +0.8
+  vhf_hi     152.46  fpPk   -21.1  dcPk   -26.1  dPk   -5.0
+  vhf_hi     152.96  fpPk    -8.3  dcPk    -6.6  dPk   +1.7
+  vhf_hi     153.13  fpPk   -33.2  dcPk   -29.9  dPk   +3.3
+  vhf_hi     161.24  fpPk   -31.8  dcPk   -27.1  dPk   +4.7
+  vhf_hi     161.68  fpPk   -27.7  dcPk   -22.9  dPk   +4.8
+  vhf_hi     162.45  fpPk   -33.7  dcPk   -28.7  dPk   +5.0
+  vhf_hi     162.55  fpPk     0.9  dcPk     5.7  dPk   +4.8
+  vhf_hi     164.30  fpPk   -34.4  dcPk   -29.9  dPk   +4.5
+  vhf_hi     164.73  fpPk   -31.4  dcPk   -27.0  dPk   +4.4
+  vhf_hi     165.17  fpPk   -32.9  dcPk   -28.6  dPk   +4.3
+  vhf_hi   median dPk +4.1 dB over 16 carriers; floor change 0.7 dB; net SNR change about +3.3 dB
+
+=== 4. New frequencies: copies of a stronger signal, or independent? ===
+
+-- airband: 11 new --
+    118.52  seen   4 scans  pk  -33.7  copy? of 120.48 (offset -1.96 MHz, gap 27 dB, spread 0.6)
+    119.53  seen   3 scans  pk  -33.6  copy? of 135.80 (offset -16.27 MHz, gap 17 dB, spread 3.2)
+    120.08  seen   9 scans  pk  -32.2  no strong partner: probably real
+    120.98  seen   5 scans  pk  -33.6  no strong partner: probably real
+    123.00  seen   4 scans  pk  -25.8  no strong partner: probably real
+    123.78  seen   8 scans  pk  -34.2  no strong partner: probably real
+    124.91  seen   3 scans  pk  -32.1  no strong partner: probably real
+    125.50  seen   4 scans  pk  -32.8  no strong partner: probably real
+    127.55  seen   3 scans  pk  -35.3  no strong partner: probably real
+    128.23  seen   4 scans  pk  -33.5  no strong partner: probably real
+    134.23  seen   5 scans  pk  -34.2  no strong partner: probably real
+
+-- gmrs462: 4 new --
+    462.45  seen   6 scans  pk  -20.2  no strong partner: probably real
+    462.46  seen  10 scans  pk  -20.4  no strong partner: probably real
+    462.56  seen   3 scans  pk  -20.2  no strong partner: probably real
+    462.65  seen  21 scans  pk  -20.2  no strong partner: probably real
+
+-- lmr_450: 57 new --
+    450.13  seen  15 scans  pk  -20.4  copy? of 450.53 (offset -0.40 MHz, gap 13 dB, spread 0.5)
+    451.26  seen   9 scans  pk  -20.9  copy? of 452.47 (offset -1.21 MHz, gap 20 dB, spread 1.1)
+    451.74  seen   5 scans  pk    2.4  no strong partner: probably real
+    452.06  seen   9 scans  pk  -16.7  copy? of 455.26 (offset -3.20 MHz, gap 13 dB, spread 0.4)
+    452.08  seen   6 scans  pk  -13.6  copy? of 451.85 (offset +0.23 MHz, gap 16 dB, spread 3.0)
+    452.18  seen   3 scans  pk  -16.3  copy? of 461.66 (offset -9.48 MHz, gap 12 dB, spread 1.7)
+    452.29  seen  11 scans  pk  -17.4  copy? of 453.09 (offset -0.80 MHz, gap 13 dB, spread 0.2)
+    452.69  seen   9 scans  pk  -18.0  copy? of 455.49 (offset -2.80 MHz, gap 16 dB, spread 0.1)
+    453.05  seen  41 scans  pk  -15.9  copy? of 451.85 (offset +1.20 MHz, gap 19 dB, spread 0.7)
+    453.67  seen  41 scans  pk  -18.1  copy? of 452.47 (offset +1.20 MHz, gap 17 dB, spread 1.4)
+    453.81  seen   5 scans  pk  -14.2  copy? of 451.85 (offset +1.96 MHz, gap 17 dB, spread 1.7)
+    453.94  seen   3 scans  pk  -14.5  no strong partner: probably real
+    453.95  seen   3 scans  pk  -19.3  copy? of 451.85 (offset +2.10 MHz, gap 20 dB, spread 2.4)
+    454.03  seen   8 scans  pk  -17.9  no strong partner: probably real
+    454.11  seen   6 scans  pk  -19.2  no strong partner: probably real
+    454.27  seen   3 scans  pk    1.2  no strong partner: probably real
+    454.30  seen   8 scans  pk    2.5  no strong partner: probably real
+    454.38  seen   5 scans  pk   -8.8  no strong partner: probably real
+    454.41  seen   4 scans  pk  -10.2  no strong partner: probably real
+    454.50  seen   5 scans  pk    2.5  no strong partner: probably real
+    454.52  seen   6 scans  pk    2.6  no strong partner: probably real
+    454.64  seen   4 scans  pk  -12.2  no strong partner: probably real
+    454.69  seen   7 scans  pk  -17.2  copy? of 452.47 (offset +2.22 MHz, gap 16 dB, spread 3.8)
+    454.71  seen   4 scans  pk  -14.1  copy? of 452.47 (offset +2.24 MHz, gap 13 dB, spread 3.7)
+    454.74  seen   7 scans  pk  -13.6  no strong partner: probably real
+    454.79  seen   4 scans  pk  -14.3  copy? of 455.49 (offset -0.70 MHz, gap 12 dB, spread 3.3)
+    454.81  seen   5 scans  pk  -14.3  no strong partner: probably real
+    454.86  seen   8 scans  pk  -13.3  no strong partner: probably real
+    454.91  seen   5 scans  pk  -15.9  copy? of 455.49 (offset -0.58 MHz, gap 13 dB, spread 3.4)
+    454.93  seen   3 scans  pk  -13.3  copy? of 451.85 (offset +3.08 MHz, gap 14 dB, spread 2.2)
+    454.96  seen   8 scans  pk  -14.6  no strong partner: probably real
+    455.06  seen   5 scans  pk  -16.1  copy? of 452.47 (offset +2.59 MHz, gap 15 dB, spread 3.6)
+    455.09  seen   6 scans  pk  -17.3  no strong partner: probably real
+    455.11  seen   3 scans  pk  -16.4  copy? of 461.66 (offset -6.55 MHz, gap 12 dB, spread 2.8)
+    455.14  seen   5 scans  pk  -14.4  no strong partner: probably real
+    455.19  seen   4 scans  pk  -16.5  copy? of 455.71 (offset -0.52 MHz, gap 17 dB, spread 0.3)
+    455.21  seen   3 scans  pk  -15.3  copy? of 452.47 (offset +2.74 MHz, gap 15 dB, spread 1.6)
+    455.23  seen   4 scans  pk  -12.2  no strong partner: probably real
+    455.31  seen  35 scans  pk  -19.1  no strong partner: probably real
+    455.41  seen   7 scans  pk  -15.9  no strong partner: probably real
+    455.46  seen   3 scans  pk  -11.6  copy? of 453.55 (offset +1.91 MHz, gap 14 dB, spread 0.9)
+    455.54  seen   4 scans  pk  -16.3  copy? of 451.85 (offset +3.69 MHz, gap 16 dB, spread 2.9)
+    455.56  seen   3 scans  pk  -16.0  copy? of 452.47 (offset +3.09 MHz, gap 15 dB, spread 2.3)
+    455.59  seen   5 scans  pk  -12.2  no strong partner: probably real
+    455.63  seen   4 scans  pk  -17.3  copy? of 452.47 (offset +3.16 MHz, gap 15 dB, spread 2.6)
+    455.66  seen  15 scans  pk  -16.1  no strong partner: probably real
+    455.81  seen   9 scans  pk  -14.8  no strong partner: probably real
+    455.86  seen   6 scans  pk  -16.4  copy? of 452.47 (offset +3.39 MHz, gap 15 dB, spread 3.0)
+    455.89  seen  12 scans  pk  -14.9  copy? of 452.47 (offset +3.42 MHz, gap 14 dB, spread 3.5)
+    455.94  seen   5 scans  pk  -14.2  no strong partner: probably real
+    456.01  seen   5 scans  pk  -16.7  no strong partner: probably real
+    457.97  seen   5 scans  pk  -20.2  copy? of 452.11 (offset +5.86 MHz, gap 15 dB, spread 0.7)
+    457.98  seen   7 scans  pk  -18.5  copy? of 456.78 (offset +1.20 MHz, gap 18 dB, spread 0.9)
+    458.04  seen  35 scans  pk  -17.4  copy? of 452.11 (offset +5.93 MHz, gap 12 dB, spread 2.0)
+    460.45  seen  22 scans  pk    2.6  no strong partner: probably real
+    461.06  seen   6 scans  pk  -20.1  copy? of 451.85 (offset +9.21 MHz, gap 23 dB, spread 3.1)
+    461.67  seen   3 scans  pk   -8.3  no strong partner: probably real
+
+-- lmr_463: 16 new --
+    463.33  seen   3 scans  pk  -18.0  copy? of 464.26 (offset -0.93 MHz, gap 14 dB, spread 3.9)
+    464.02  seen   4 scans  pk  -13.0  no strong partner: probably real
+    464.31  seen   3 scans  pk   -9.0  no strong partner: probably real
+    464.53  seen   8 scans  pk  -13.8  no strong partner: probably real
+    464.63  seen   3 scans  pk   -2.0  no strong partner: probably real
+    464.72  seen   7 scans  pk   -6.2  no strong partner: probably real
+    464.73  seen   3 scans  pk    0.1  no strong partner: probably real
+    464.89  seen   3 scans  pk   -6.7  no strong partner: probably real
+    465.17  seen   3 scans  pk   -5.6  no strong partner: probably real
+    465.21  seen   3 scans  pk   -7.4  no strong partner: probably real
+    465.29  seen   3 scans  pk  -13.2  no strong partner: probably real
+    465.32  seen   4 scans  pk   -2.0  no strong partner: probably real
+    465.48  seen   4 scans  pk   -0.6  no strong partner: probably real
+    465.51  seen   3 scans  pk   -1.8  no strong partner: probably real
+    465.56  seen   3 scans  pk    0.4  no strong partner: probably real
+    465.59  seen   3 scans  pk   -2.6  no strong partner: probably real
+
+-- uhf_ham: 44 new --
+    430.98  seen   3 scans  pk  -29.3  no strong partner: probably real
+    431.00  seen   3 scans  pk  -29.0  copy? of 433.88 (offset -2.88 MHz, gap 16 dB, spread 3.7)
+    431.01  seen   3 scans  pk  -29.0  copy? of 433.94 (offset -2.93 MHz, gap 36 dB, spread 1.6)
+    431.02  seen   3 scans  pk  -28.5  copy? of 433.94 (offset -2.92 MHz, gap 36 dB, spread 0.6)
+    431.03  seen   4 scans  pk  -29.1  no strong partner: probably real
+    431.07  seen  11 scans  pk  -28.3  no strong partner: probably real
+    431.08  seen   3 scans  pk  -26.4  copy? of 433.94 (offset -2.86 MHz, gap 34 dB, spread 1.8)
+    431.10  seen  42 scans  pk   -2.6  no strong partner: probably real
+    431.13  seen  13 scans  pk  -27.9  no strong partner: probably real
+    431.14  seen   7 scans  pk  -28.5  copy? of 433.88 (offset -2.74 MHz, gap 16 dB, spread 2.8)
+    431.16  seen   5 scans  pk  -29.5  no strong partner: probably real
+    431.18  seen   6 scans  pk  -29.3  no strong partner: probably real
+    431.19  seen   5 scans  pk  -29.4  copy? of 433.94 (offset -2.75 MHz, gap 36 dB, spread 1.1)
+    431.20  seen   5 scans  pk  -28.7  copy? of 433.88 (offset -2.68 MHz, gap 16 dB, spread 3.6)
+    431.22  seen   3 scans  pk  -29.1  copy? of 433.94 (offset -2.72 MHz, gap 36 dB, spread 1.6)
+    431.23  seen   3 scans  pk  -29.1  no strong partner: probably real
+    432.47  seen   3 scans  pk  -29.1  copy? of 431.10 (offset +1.37 MHz, gap 30 dB, spread 0.7)
+    433.25  seen   4 scans  pk  -24.8  no strong partner: probably real
+    433.63  seen  40 scans  pk  -23.6  no strong partner: probably real
+    433.66  seen   3 scans  pk  -28.7  no strong partner: probably real
+    433.69  seen   3 scans  pk  -29.0  copy? of 431.10 (offset +2.59 MHz, gap 27 dB, spread 2.8)
+    433.70  seen   8 scans  pk  -28.0  copy? of 433.94 (offset -0.24 MHz, gap 36 dB, spread 2.2)
+    433.71  seen   6 scans  pk  -27.7  copy? of 431.10 (offset +2.61 MHz, gap 26 dB, spread 4.0)
+    433.72  seen   5 scans  pk  -28.7  copy? of 433.94 (offset -0.22 MHz, gap 35 dB, spread 1.1)
+    433.73  seen  13 scans  pk  -28.4  copy? of 433.94 (offset -0.21 MHz, gap 36 dB, spread 2.2)
+    433.74  seen   8 scans  pk  -27.8  no strong partner: probably real
+    433.75  seen   6 scans  pk  -26.4  no strong partner: probably real
+    433.76  seen   9 scans  pk  -26.9  no strong partner: probably real
+    433.77  seen  11 scans  pk  -27.3  no strong partner: probably real
+    433.93  seen   6 scans  pk    5.7  no strong partner: probably real
+    433.96  seen   3 scans  pk   -7.2  no strong partner: probably real
+    434.12  seen  16 scans  pk  -27.2  no strong partner: probably real
+    434.13  seen   8 scans  pk  -27.3  no strong partner: probably real
+    434.14  seen   8 scans  pk  -28.3  no strong partner: probably real
+    434.15  seen   7 scans  pk  -27.8  copy? of 433.94 (offset +0.21 MHz, gap 36 dB, spread 1.6)
+    434.16  seen  10 scans  pk  -28.3  no strong partner: probably real
+    434.17  seen   5 scans  pk  -28.4  no strong partner: probably real
+    434.18  seen   3 scans  pk  -28.6  copy? of 433.93 (offset +0.25 MHz, gap 34 dB, spread 1.6)
+    434.20  seen   3 scans  pk  -29.1  no strong partner: probably real
+    434.21  seen   3 scans  pk  -28.4  copy? of 433.88 (offset +0.33 MHz, gap 17 dB, spread 3.5)
+    434.25  seen  11 scans  pk  -26.9  no strong partner: probably real
+    443.88  seen   4 scans  pk  -26.9  copy? of 433.88 (offset +10.00 MHz, gap 16 dB, spread 1.6)
+    444.50  seen   3 scans  pk  -25.1  copy? of 431.10 (offset +13.40 MHz, gap 24 dB, spread 1.1)
+    444.85  seen   6 scans  pk  -27.7  copy? of 433.94 (offset +10.91 MHz, gap 34 dB, spread 1.7)
+
+-- vhf_hi: 18 new --
+    150.19  seen   3 scans  pk  -33.9  copy? of 151.50 (offset -1.31 MHz, gap 31 dB, spread 0.7)
+    150.34  seen   5 scans  pk  -34.3  copy? of 152.04 (offset -1.70 MHz, gap 27 dB, spread 0.5)
+    150.43  seen   3 scans  pk  -35.5  copy? of 152.04 (offset -1.61 MHz, gap 29 dB, spread 0.7)
+    151.16  seen   7 scans  pk  -34.9  copy? of 162.55 (offset -11.39 MHz, gap 40 dB, spread 3.1)
+    153.02  seen   3 scans  pk  -34.9  copy? of 152.04 (offset +0.98 MHz, gap 21 dB, spread 1.1)
+    153.41  seen   4 scans  pk  -35.3  copy? of 152.54 (offset +0.87 MHz, gap 26 dB, spread 0.5)
+    153.73  seen   4 scans  pk  -36.0  copy? of 152.42 (offset +1.31 MHz, gap 32 dB, spread 0.4)
+    153.92  seen   5 scans  pk  -33.7  copy? of 162.55 (offset -8.63 MHz, gap 39 dB, spread 0.9)
+    154.30  seen   3 scans  pk  -33.8  copy? of 152.12 (offset +2.18 MHz, gap 24 dB, spread 0.2)
+    159.33  seen   4 scans  pk  -35.5  copy? of 152.42 (offset +6.91 MHz, gap 31 dB, spread 0.7)
+    159.34  seen   7 scans  pk  -34.0  no strong partner: probably real
+    161.07  seen   3 scans  pk  -29.9  no strong partner: probably real
+    162.11  seen  37 scans  pk  -35.0  copy? of 162.55 (offset -0.44 MHz, gap 41 dB, spread 0.6)
+    162.40  seen   8 scans  pk  -34.7  copy? of 152.04 (offset +10.36 MHz, gap 21 dB, spread 1.3)
+    162.68  seen  10 scans  pk  -34.3  copy? of 152.96 (offset +9.72 MHz, gap 28 dB, spread 2.5)
+    162.73  seen   3 scans  pk  -35.8  copy? of 161.68 (offset +1.05 MHz, gap 13 dB, spread 0.2)
+    162.99  seen  49 scans  pk  -34.5  copy? of 162.55 (offset +0.44 MHz, gap 40 dB, spread 0.8)
+    163.86  seen  35 scans  pk  -35.1  copy? of 162.55 (offset +1.31 MHz, gap 41 dB, spread 0.6)
