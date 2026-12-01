@@ -1,0 +1,6 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE
+0,427.075,427.075000,,5.000000,,88.5,88.5,23,NN,23,Tone->Tone,NFM,12.5,,50W,"seen 29% of scans, avg duty 25%, 12d of data, RX only, freq approx",,,,
+1,427.1,427.100000,,5.000000,,88.5,88.5,23,NN,23,Tone->Tone,NFM,12.5,,50W,"seen 7% of scans, avg duty 8%, 12d of data, RX only, freq approx",,,,
+2,443.15,443.150000,,5.000000,,88.5,88.5,23,NN,23,Tone->Tone,NFM,12.5,,50W,"seen 52% of scans, avg duty 13%, 12d of data, RX only, freq approx",,,,
+3,444.2,444.200000,,5.000000,,88.5,88.5,23,NN,23,Tone->Tone,NFM,12.5,,50W,"seen 8% of scans, avg duty 11%, 12d of data, RX only, freq approx",,,,
+4,448.8625,448.862500,,5.000000,,88.5,88.5,23,NN,23,Tone->Tone,NFM,12.5,,50W,"seen 6% of scans, avg duty 33%, 12d of data, RX only, freq approx",,,,

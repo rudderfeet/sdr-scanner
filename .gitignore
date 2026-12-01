@@ -226,6 +226,7 @@ __marimo__/
 raw/
 labeled/
 antoff/
-*.csv
-*.log
+chirp/personal/
 *.ttf
+Radio_Reference*
+*.bak*
